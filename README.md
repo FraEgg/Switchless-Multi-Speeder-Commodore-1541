@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/Multi-Speeder_Logo.png" alt="Multi-Speeder logo" width="320"></p>
 
-# Switchless 8x Multi-Floppy-Speeder V3 for the Commodore 1541
+# Switchless 8x Multi-Floppy-Speeder V3 for the Commodore 1541 and 1541-II
 
-**512 KB flash EPROM and 512 KB RAM for the Commodore 1541 and 1541-II floppy drives, with parallel port and DolphinDos26.**
+**512 KB flash EPROM and 512 KB RAM for the Commodore 1541 and 1541-II floppy drives, with parallel port and DolphinDos26 – one board for each drive, same circuit and firmware.**
 
 **Language:** [English](#english) · [Deutsch](#deutsch)
 
@@ -11,7 +11,10 @@
 | MS-ROM-Builder (browser tool for your own EPROM images) | [HTML](rom-builder/MS-ROM-Builder.html) | [HTML](rom-builder/MS-ROM-Builder.html) |
 | 1541 Multi-Speeder V3 manual (hardware, parallel cable, C64 kernal, build instructions, BOM) | [PDF](manuals/en/MultiSpeeder1541_Manual.pdf) | [PDF](manuals/de/MultiSpeeder1541_Handbuch.pdf) |
 | DolphinDos26 manual (operation, commands, MS-Tools) | [DolphinDOS26](https://github.com/FraEgg/DolphinDOS) | [DolphinDOS26](https://github.com/FraEgg/DolphinDOS) |
-| Interactive bill of materials (open in a browser) | [HTML](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) | [HTML](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) |
+| Interactive bill of materials, board for the **1541** (open in a browser) | [HTML](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) | [HTML](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) |
+| Interactive bill of materials, board for the **1541-II** (open in a browser) | [HTML](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) | [HTML](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) |
+| Order the **1541** board at PCBWay / Platine für die **1541** bei PCBWay bestellen | [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) | [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) |
+| Order the **1541-II** board at PCBWay / Platine für die **1541-II** bei PCBWay bestellen | [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html) | [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html) |
 
 **Related projects:**
 
@@ -24,7 +27,10 @@
 | Switchless 8x Multi-Floppy-Speeder for the C128DCR (internal 1571) | [github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571) |
 | FPGA core TRX64 C64-MS: the C64 with a 1541 and this Multi-Speeder V3 for the C64 Ultimate and the Ultimate 64 Elite II | [github.com/FraEgg/TRX64U-MultiCore-Multi-Speeder](https://github.com/FraEgg/TRX64U-MultiCore-Multi-Speeder) |
 
-<p align="center"><img src="assets/installation-1541-II.jpg" alt="1541 Multi-Speeder fitted in a Commodore 1541-II" width="560"></p>
+<p align="center">
+<img src="assets/installation-1541-I.jpg" alt="Multi-Speeder for the 1541 fitted in a Commodore 1541" width="300">
+<img src="assets/installation-1541-II.jpg" alt="Multi-Speeder for the 1541-II fitted in a Commodore 1541-II" width="440">
+</p>
 
 ---
 
@@ -32,7 +38,7 @@
 
 ## What is this?
 
-The **1541 Switchless 8x Multi-Floppy-Speeder V3** speeds up the **Commodore 1541** and **1541-II** floppy drives. It is a single board that sits in the CPU socket of the drive (1541: UC4, 1541-II: U3); the 6502 goes into the socket on the board. The parallel port is taken out of the drive with a cable to the user port of the C64 or C128. All parts are fitted inside the drive.
+The **1541 Switchless 8x Multi-Floppy-Speeder V3** speeds up the **Commodore 1541** and **1541-II** floppy drives. There are two boards with the same circuit, the same firmware and the same EPROM template: one for the **original 1541** (CPU socket UC4) and one for the **1541-II** (CPU socket U3) – see [Two boards: 1541 and 1541-II](#two-boards-1541-and-1541-ii). The board sits in the CPU socket of the drive; the 6502 goes into the socket on the board. The parallel port is taken out of the drive with a cable to the user port of the C64 or C128. All parts are fitted inside the drive.
 
 - **8 DOS banks** of 64 KB in a 512 KB flash EPROM **29F040**, switched by DOS command without a switch (`@I:n@RNROM`); the LED flashes n times
 - **512 KB RAM** in the drive, mapped as 64 banks of 8 KB at `$6000`–`$7FFF`
@@ -43,6 +49,32 @@ The **1541 Switchless 8x Multi-Floppy-Speeder V3** speeds up the **Commodore 154
 With **DolphinDos26** in the 1541 and a **DolphinDos26 kernal** in the computer, the drive gets parallel transfer, track cache, whole disks in the drive RAM (`CDR`/`CDW`), a RAM disk (`CDM`), the MS-Addon-API and the MS-Tools. The original Commodore DOS and other speeders stay available in the other banks.
 
 Without real hardware, the Multi-Speeder V3 also runs as an FPGA core: **TRX64 C64-MS** for TRX64U MultiCore recreates the C64 with a 1541 and this board in the **C64 Ultimate** and the **Ultimate 64 Elite II**, using the same image `C1541_29F040.BIN` from the `rom` folder of this repository. See [TRX64U-MultiCore-Multi-Speeder](https://github.com/FraEgg/TRX64U-MultiCore-Multi-Speeder).
+
+## Two boards: 1541 and 1541-II
+
+The 1541 and the 1541-II have different main boards, so each drive gets its own Multi-Speeder board. Circuit, address decoder (GAL), ATmega firmware, EPROM template and operation are the same; only the board, the package of the ATmega and the position of some parts differ.
+
+| | Board for the **1541** | Board for the **1541-II** |
+|---|---|---|
+| Fits | original Commodore 1541 | Commodore 1541-II |
+| CPU socket in the drive / DOS ROMs to remove | UC4 / UB3 and UB4 | U3 / U4 |
+| Board size | 64.5 × 102.0 mm | 93.2 × 59.2 mm |
+| ATmega328P (U6) | DIP-28 in a socket (ATMEGA328P-PU) | TQFP-32, SMD (ATMEGA328P-AU) |
+| SMD parts | U5, U7 (bottom), U8 (top), R1 | U5, U6, U7, U8 (top), R1 (bottom) |
+| EPROM socket U3, PIA socket U4 | top side | bottom side |
+| Parallel connector | CN2 | CN1 and CN2 (same pinout, bottom side) |
+| SPI header for the ATmega | J4 | J5 |
+| Extra solder jumper | – | J4 RESET TYPE (closed): drive reset to the 6502 |
+| Gerber files | [`v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip) | [`v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip) |
+| Bill of materials | [CSV](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.csv), [interactive](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) | [CSV](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.csv), [interactive](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) |
+| Schematic, board drawing | [schematic](hardware/schematics/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_schematics.pdf), [board](hardware/schematics/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_PCB.pdf) | [schematic](hardware/schematics/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_schematics.pdf), [board](hardware/schematics/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_PCB.pdf) |
+| Order at PCBWay | [Multi-Speeder V3 for the 1541](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) | [Multi-Speeder V3 for the 1541-II](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html) |
+
+<p align="center">
+<img src="assets/board-top.jpg" alt="Board for the 1541, top" width="260">
+<img src="assets/board-1541-II-top.jpg" alt="Board for the 1541-II, top" width="380">
+<img src="assets/board-1541-II-bottom.jpg" alt="Board for the 1541-II, bottom" width="380">
+</p>
 
 ## Which files do I need?
 
@@ -103,16 +135,18 @@ Areas mapped after each command (every RAM area shows the same 8 KB window of th
 
 | Folder | Content |
 |---|---|
-| [`hardware/gerber`](hardware/gerber) | Gerber files V3.3 (two layers, with PCBWay BOM and position file) |
-| [`hardware/schematics`](hardware/schematics) | Schematic and board drawing V3.3 as PDF |
-| [`hardware/bom`](hardware/bom) | Bill of materials V3.3 (CSV) and interactive BOM (`_ibom.html`) |
+| [`hardware/gerber`](hardware/gerber) | Gerber files V3.3 for both boards (two layers, with PCBWay BOM and position file) |
+| [`hardware/schematics`](hardware/schematics) | Schematics and board drawings V3.3 of both boards as PDF |
+| [`hardware/bom`](hardware/bom) | Bills of materials V3.3 of both boards (CSV, the 1541-II list with manufacturer part numbers and DigiKey/Mouser links) and interactive BOMs (`_ibom.html`) |
 | [`hardware/gal`](hardware/gal) | JED file, circuit for the program Digital (`.dig`), memory map table and diagram of the address decoder |
-| [`hardware/atmega328p`](hardware/atmega328p) | Firmware of the microcontroller |
+| [`hardware/atmega328p`](hardware/atmega328p) | Firmware of the microcontroller (the same for both boards) |
 
 <p align="center">
-<img src="assets/board-top.jpg" alt="Multi-Speeder board, top" width="420">
-<img src="assets/board-bottom.jpg" alt="Multi-Speeder board, bottom" width="420">
+<img src="assets/board-top.jpg" alt="Board for the 1541, top" width="420">
+<img src="assets/board-bottom.jpg" alt="Board for the 1541, bottom" width="420">
 </p>
+
+The parts and their references are the same on both boards; the differences are listed in [Two boards: 1541 and 1541-II](#two-boards-1541-and-1541-ii).
 
 | Part | Value | Task |
 |---|---|---|
@@ -121,22 +155,23 @@ Areas mapped after each command (every RAM area shows the same 8 KB window of th
 | U3 | 29F040 (alternatives 27C040, SST39SF040), PLCC32 socket | 8 DOS banks of 64 KB |
 | U4 | MC68B21 or W65C21 (PIA) | parallel port PA0–PA7, CA1, CA2; RAM bank PB0–PB5 |
 | U5 | 74AHCT273 (SOIC-20) | bank latch A16–A18 |
-| U6 | ATmega328P-PU, crystal Y1 20 MHz, C3/C4 22 pF | recognises `n@RNROM` and switches the bank |
+| U6 | ATmega328P (1541: DIP-28, 1541-II: TQFP-32), crystal Y1 20 MHz, C3/C4 22 pF | recognises `n@RNROM` and switches the bank |
 | U7 | ATF16V8B(QL) (SOIC-20) | address decoder |
 | U8 | AS6C4008-55 (SOP32) | 512 KB SRAM |
 | D1, R3 | LED 3 mm, 560 Ω | flashes n times when switching to bank n |
 | R2 | 10 kΩ | reset pull-up of the ATmega |
 | RN1 | 10 kΩ SIP7 | pull-ups of the RAM address lines A13–A18 |
 | C1, C5–C7 | 100 nF | decoupling |
-| CN2 Parallel | Micro-MaTch, 10-way | parallel port to the user port of the computer |
+| CN2 Parallel (1541-II: CN1 and CN2) | Micro-MaTch, 10-way | parallel port to the user port of the computer |
 | J3 ROM Select | 1×3 pin header | pin 1 SELROM, pin 2 GND, pin 3 RSTROM: briefly connecting pin 3 to GND resets to bank 1, pin 1 to GND advances one bank |
-| J4 SPI | 2×3 pin header | ISP connector for programming the ATmega on the board |
+| J4 SPI (1541-II: J5) | 2×3 pin header | ISP connector for programming the ATmega on the board |
+| J4 RESET TYPE (1541-II only) | solder jumper, closed | connects the reset of the drive to the 6502 |
 | J1 | solder jumper, closed | open only for a WDC 65C02 (then fit R1 3.3 kΩ, SMD 1206) – DolphinDos26 needs the original NMOS 6502, J1 stays closed |
 | J2 | solder jumper, three pads | EPROM type: 29F040 and SST39SF040 pad 1–2, 27C040 pad 2–3 |
 
-ATmega328P fuse bytes: low `0xFF`, high `0xDE`, extended `0xFD`, lock bits `0xCF`. When programming with the XGecu project file, do not program the EEPROM. The complete bill of materials with DigiKey and Mouser links, the assembly order (SMD parts U5, U7, U8 first), the parallel cable pinout and the installation in the 1541 are in the [manual](manuals/en/MultiSpeeder1541_Manual.pdf), chapters 2, 8 and 9.
+ATmega328P fuse bytes: low `0xFF`, high `0xDE`, extended `0xFD`, lock bits `0xCF`. When programming with the XGecu project file, do not program the EEPROM. The complete bill of materials with DigiKey and Mouser links, the assembly order (SMD parts U5, U7, U8 first), the parallel cable pinout and the installation in the 1541 and 1541-II are in the [manual](manuals/en/MultiSpeeder1541_Manual.pdf).
 
-**Ordering the boards:** The boards can be made by any common PCB manufacturer from the Gerber files.
+**Ordering the boards:** Both boards can be made by any common PCB manufacturer from the Gerber files, or ordered directly via my projects at PCBWay: [Multi-Speeder V3 for the 1541](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) and [Multi-Speeder V3 for the 1541-II](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html).
 
 ## MS-ROM-Builder (build your own EPROM images)
 
@@ -153,9 +188,9 @@ ATmega328P fuse bytes: low `0xFF`, high `0xDE`, extended `0xFD`, lock bits `0xCF
 
 1. Program the **29F040** for the Multi-Speeder board with the template `C1541_29F040.BIN` or with your own image (alternatives: 27C040 or SST39SF040). Set solder jumper **J2** for the EPROM type.
 2. Program GAL and ATmega (do not program the ATmega EEPROM).
-3. Open the 1541, take out the 6502 (1541: socket UC4, 1541-II: U3; socket it first if it is soldered in) and **remove the DOS ROMs** (1541: UB3 and UB4, 1541-II: U4) – the Multi-Speeder now supplies the DOS; a ROM left in place causes an address conflict.
+3. Open the drive, take out the 6502 (1541: socket UC4, 1541-II: U3; socket it first if it is soldered in) and **remove the DOS ROMs** (1541: UB3 and UB4, 1541-II: U4) – the Multi-Speeder now supplies the DOS; a ROM left in place causes an address conflict.
 4. Plug the Multi-Speeder board into the CPU socket, put the 6502 into socket U1 of the board.
-5. Connect the parallel cable from CN2 to the user port of the computer (CN2 pin 1 CA2 → FLAG2, pins 2–9 PA0–PA7 → PB0–PB7, pin 10 CA1 ← PC2; manual chapter 2.4).
+5. Connect the parallel cable from CN2 (1541-II: CN1 or CN2) to the user port of the computer (CN2 pin 1 CA2 → FLAG2, pins 2–9 PA0–PA7 → PB0–PB7, pin 10 CA1 ← PC2; manual chapter 2.5).
 6. In the computer, fit a DolphinDos26 kernal: `C64DolphinDos26.bin` (C64), `C64IIDolphinDos26.bin` (C64 II, and C64 mode of the C128); the C128 kernal for C128 mode is in the [DolphinDOS26](https://github.com/FraEgg/DolphinDOS) release.
 7. At the first start the drive reports `73,CBM DOS V2.6 1541` (bank 1). Switch with `OPEN 1,8,15,"I:8@RNROM":CLOSE 1`, the LED flashes eight times. `@` reports `73,DOLPHINDOS26 1541,00,00`, loading shows `LOADING DD:`.
 8. Test the RAM with `MS-DIAG` from the MS-Tools disk.
@@ -180,7 +215,7 @@ rom/             DolphinDos26 ROMs for the 1541 and the C64 (also C64 mode of th
                  EPROM template C1541_29F040.BIN (drive)
 ms-tools/        ms-tools.d64
 rom-builder/     MS-ROM-Builder: browser tool for your own EPROM images
-hardware/        Gerber, schematics, BOM, GAL and ATmega files (V3.3)
+hardware/        Gerber, schematics, BOM, GAL and ATmega files (V3.3, boards for 1541 and 1541-II)
 assets/          Images for this page
 tools/           Maintenance scripts for this repository (make_eprom_1541.py, update_release.py)
 CHECKSUMS.*      MD5 and SHA-256 of all published files
@@ -223,7 +258,7 @@ Free for private, non-commercial use. No sale and no commercial use (boards, kit
 
 ## Was ist das?
 
-Der **1541 Switchless 8x Multi-Floppy-Speeder V3** beschleunigt die Diskettenlaufwerke **Commodore 1541** und **1541-II**. Er besteht aus einer Platine, die im CPU-Sockel des Laufwerks sitzt (1541: UC4, 1541-II: U3); die 6502 kommt in den Sockel auf der Platine. Der Parallelport wird mit einem Kabel aus dem Laufwerk zum Userport des C64 oder C128 geführt. Alle Teile sind im Laufwerk verbaut.
+Der **1541 Switchless 8x Multi-Floppy-Speeder V3** beschleunigt die Diskettenlaufwerke **Commodore 1541** und **1541-II**. Es gibt zwei Platinen mit derselben Schaltung, derselben Firmware und derselben EPROM-Vorlage: eine für die **originale 1541** (CPU-Sockel UC4) und eine für die **1541-II** (CPU-Sockel U3) – siehe [Zwei Platinen: 1541 und 1541-II](#zwei-platinen-1541-und-1541-ii). Die Platine sitzt im CPU-Sockel des Laufwerks; die 6502 kommt in den Sockel auf der Platine. Der Parallelport wird mit einem Kabel aus dem Laufwerk zum Userport des C64 oder C128 geführt. Alle Teile sind im Laufwerk verbaut.
 
 - **8 DOS-Bänke** zu 64 KB in einem 512-KB-Flash-EPROM **29F040**, umgeschaltet per DOS-Befehl ohne Schalter (`@I:n@RNROM`); die Leuchtdiode blinkt n-mal
 - **512 KB RAM** im Laufwerk, eingeblendet als 64 Bänke zu 8 KB bei `$6000`–`$7FFF`
@@ -234,6 +269,32 @@ Der **1541 Switchless 8x Multi-Floppy-Speeder V3** beschleunigt die Diskettenlau
 Mit **DolphinDos26** in der 1541 und einem **DolphinDos26-Kernal** im Rechner bietet das Laufwerk Parallelübertragung, Track-Cache, ganze Disketten im Laufwerks-RAM (`CDR`/`CDW`), eine RAM-Disk (`CDM`), die MS-Addon-API und die MS-Tools. Das originale Commodore-DOS und andere Speeder bleiben in den übrigen Bänken erreichbar.
 
 Auch ohne echte Hardware läuft der Multi-Speeder V3, nämlich als FPGA-Core: **TRX64 C64-MS** für TRX64U MultiCore bildet den C64 mit 1541 und dieser Platine im **C64 Ultimate** und im **Ultimate 64 Elite II** nach und verwendet dasselbe Image `C1541_29F040.BIN` aus dem Ordner `rom` dieses Repositorys. Siehe [TRX64U-MultiCore-Multi-Speeder](https://github.com/FraEgg/TRX64U-MultiCore-Multi-Speeder).
+
+## Zwei Platinen: 1541 und 1541-II
+
+1541 und 1541-II haben unterschiedliche Hauptplatinen, deshalb gibt es für jedes Laufwerk eine eigene Multi-Speeder-Platine. Schaltung, Adressdecoder (GAL), ATmega-Firmware, EPROM-Vorlage und Bedienung sind gleich; es unterscheiden sich nur die Platine, das Gehäuse des ATmega und die Lage einiger Bauteile.
+
+| | Platine für die **1541** | Platine für die **1541-II** |
+|---|---|---|
+| Passt in | originale Commodore 1541 | Commodore 1541-II |
+| CPU-Sockel im Laufwerk / zu entfernende DOS-ROMs | UC4 / UB3 und UB4 | U3 / U4 |
+| Platinengröße | 64,5 × 102,0 mm | 93,2 × 59,2 mm |
+| ATmega328P (U6) | DIP-28 im Sockel (ATMEGA328P-PU) | TQFP-32, SMD (ATMEGA328P-AU) |
+| SMD-Bauteile | U5, U7 (unten), U8 (oben), R1 | U5, U6, U7, U8 (oben), R1 (unten) |
+| EPROM-Sockel U3, PIA-Sockel U4 | Oberseite | Unterseite |
+| Parallelanschluss | CN2 | CN1 und CN2 (gleiche Belegung, Unterseite) |
+| SPI-Stecker für den ATmega | J4 | J5 |
+| Zusätzliche Lötbrücke | – | J4 RESET TYPE (geschlossen): Laufwerks-Reset zur 6502 |
+| Gerber-Dateien | [`v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip) | [`v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip) |
+| Stückliste | [CSV](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.csv), [interaktiv](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) | [CSV](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.csv), [interaktiv](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) |
+| Schaltplan, Platinenzeichnung | [Schaltplan](hardware/schematics/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_schematics.pdf), [Platine](hardware/schematics/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_PCB.pdf) | [Schaltplan](hardware/schematics/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_schematics.pdf), [Platine](hardware/schematics/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_PCB.pdf) |
+| Bei PCBWay bestellen | [Multi-Speeder V3 für die 1541](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) | [Multi-Speeder V3 für die 1541-II](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html) |
+
+<p align="center">
+<img src="assets/board-top.jpg" alt="Platine für die 1541, Oberseite" width="260">
+<img src="assets/board-1541-II-top.jpg" alt="Platine für die 1541-II, Oberseite" width="380">
+<img src="assets/board-1541-II-bottom.jpg" alt="Platine für die 1541-II, Unterseite" width="380">
+</p>
 
 ## Welche Dateien brauche ich?
 
@@ -294,11 +355,13 @@ Eingeblendete Bereiche nach jedem Befehl (jeder RAM-Bereich zeigt dasselbe 8-KB-
 
 | Ordner | Inhalt |
 |---|---|
-| [`hardware/gerber`](hardware/gerber) | Gerber-Dateien V3.3 (zwei Lagen, mit Stückliste und Bestückungsdatei für PCBWay) |
-| [`hardware/schematics`](hardware/schematics) | Schaltplan und Platinenzeichnung V3.3 als PDF |
-| [`hardware/bom`](hardware/bom) | Stückliste V3.3 (CSV) und interaktive Stückliste (`_ibom.html`) |
+| [`hardware/gerber`](hardware/gerber) | Gerber-Dateien V3.3 beider Platinen (zwei Lagen, mit Stückliste und Bestückungsdatei für PCBWay) |
+| [`hardware/schematics`](hardware/schematics) | Schaltpläne und Platinenzeichnungen V3.3 beider Platinen als PDF |
+| [`hardware/bom`](hardware/bom) | Stücklisten V3.3 beider Platinen (CSV, die 1541-II-Liste mit Herstellernummern und DigiKey-/Mouser-Links) und interaktive Stücklisten (`_ibom.html`) |
 | [`hardware/gal`](hardware/gal) | JED-Datei, Schaltung für das Programm Digital (`.dig`), Tabelle der Speicheraufteilung und Diagramm des Adressdecoders |
-| [`hardware/atmega328p`](hardware/atmega328p) | Firmware des Mikrocontrollers |
+| [`hardware/atmega328p`](hardware/atmega328p) | Firmware des Mikrocontrollers (für beide Platinen gleich) |
+
+Bauteile und Bezeichnungen sind auf beiden Platinen gleich; die Unterschiede stehen unter [Zwei Platinen: 1541 und 1541-II](#zwei-platinen-1541-und-1541-ii).
 
 | Bauteil | Wert | Aufgabe |
 |---|---|---|
@@ -307,22 +370,23 @@ Eingeblendete Bereiche nach jedem Befehl (jeder RAM-Bereich zeigt dasselbe 8-KB-
 | U3 | 29F040 (alternativ 27C040, SST39SF040), PLCC32-Sockel | 8 DOS-Bänke zu 64 KB |
 | U4 | MC68B21 oder W65C21 (PIA) | Parallelport PA0–PA7, CA1, CA2; RAM-Bank PB0–PB5 |
 | U5 | 74AHCT273 (SOIC-20) | Bank-Latch A16–A18 |
-| U6 | ATmega328P-PU, Quarz Y1 20 MHz, C3/C4 22 pF | erkennt `n@RNROM` und schaltet die Bank |
+| U6 | ATmega328P (1541: DIP-28, 1541-II: TQFP-32), Quarz Y1 20 MHz, C3/C4 22 pF | erkennt `n@RNROM` und schaltet die Bank |
 | U7 | ATF16V8B(QL) (SOIC-20) | Adressdecoder |
 | U8 | AS6C4008-55 (SOP32) | 512-KB-SRAM |
 | D1, R3 | Leuchtdiode 3 mm, 560 Ω | blinkt beim Umschalten auf Bank n n-mal |
 | R2 | 10 kΩ | Reset-Pull-up des ATmega |
 | RN1 | 10 kΩ SIP7 | Pull-ups der RAM-Adressleitungen A13–A18 |
 | C1, C5–C7 | 100 nF | Abblockkondensatoren |
-| CN2 Parallel | Micro-MaTch, 10-polig | Parallelport zum Userport des Rechners |
+| CN2 Parallel (1541-II: CN1 und CN2) | Micro-MaTch, 10-polig | Parallelport zum Userport des Rechners |
 | J3 ROM Select | Stiftleiste 1×3 | Pin 1 SELROM, Pin 2 GND, Pin 3 RSTROM: Pin 3 kurz an GND setzt auf Bank 1 zurück, Pin 1 an GND schaltet eine Bank weiter |
-| J4 SPI | Stiftleiste 2×3 | ISP-Anschluss zum Programmieren des ATmega auf der Platine |
+| J4 SPI (1541-II: J5) | Stiftleiste 2×3 | ISP-Anschluss zum Programmieren des ATmega auf der Platine |
+| J4 RESET TYPE (nur 1541-II) | Lötbrücke, geschlossen | verbindet den Reset des Laufwerks mit der 6502 |
 | J1 | Lötbrücke, geschlossen | nur für eine WDC 65C02 öffnen (dann R1 3,3 kΩ, SMD 1206, bestücken) – DolphinDos26 braucht die originale NMOS-6502, J1 bleibt geschlossen |
 | J2 | Lötbrücke, drei Pads | EPROM-Typ: 29F040 und SST39SF040 Pad 1–2, 27C040 Pad 2–3 |
 
-Fuse-Bytes des ATmega328P: Low `0xFF`, High `0xDE`, Extended `0xFD`, Lock-Bits `0xCF`. Beim Programmieren mit der XGecu-Projektdatei das EEPROM nicht mitprogrammieren. Die vollständige Stückliste mit DigiKey- und Mouser-Links, die Bestückungsreihenfolge (zuerst die SMD-Teile U5, U7, U8), die Belegung des Parallelkabels und der Einbau in die 1541 stehen im [Handbuch](manuals/de/MultiSpeeder1541_Handbuch.pdf), Kapitel 2, 8 und 9.
+Fuse-Bytes des ATmega328P: Low `0xFF`, High `0xDE`, Extended `0xFD`, Lock-Bits `0xCF`. Beim Programmieren mit der XGecu-Projektdatei das EEPROM nicht mitprogrammieren. Die vollständige Stückliste mit DigiKey- und Mouser-Links, die Bestückungsreihenfolge (zuerst die SMD-Teile U5, U7, U8), die Belegung des Parallelkabels und der Einbau in die 1541 und 1541-II stehen im [Handbuch](manuals/de/MultiSpeeder1541_Handbuch.pdf).
 
-**Platinen bestellen:** Die Platinen lassen sich aus den Gerber-Dateien bei jedem üblichen Leiterplattenhersteller fertigen.
+**Platinen bestellen:** Beide Platinen lassen sich aus den Gerber-Dateien bei jedem üblichen Leiterplattenhersteller fertigen oder direkt über meine Projekte bei PCBWay bestellen: [Multi-Speeder V3 für die 1541](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) und [Multi-Speeder V3 für die 1541-II](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html).
 
 ## MS-ROM-Builder (EPROM-Abbilder selbst bauen)
 
@@ -339,9 +403,9 @@ Fuse-Bytes des ATmega328P: Low `0xFF`, High `0xDE`, Extended `0xFD`, Lock-Bits `
 
 1. Den **29F040** der Multi-Speeder-Platine mit der Vorlage `C1541_29F040.BIN` oder mit einem eigenen Abbild brennen (alternativ 27C040 oder SST39SF040). Die Lötbrücke **J2** passend zum EPROM-Typ setzen.
 2. GAL und ATmega programmieren (das EEPROM des ATmega nicht mitprogrammieren).
-3. Die 1541 öffnen, die 6502 herausnehmen (1541: Sockel UC4, 1541-II: U3; ist sie eingelötet, vorher einen Sockel einsetzen) und **die DOS-ROMs entfernen** (1541: UB3 und UB4, 1541-II: U4) – der Multi-Speeder liefert jetzt das DOS; ein verbliebenes ROM führt zu einem Adresskonflikt.
+3. Das Laufwerk öffnen, die 6502 herausnehmen (1541: Sockel UC4, 1541-II: U3; ist sie eingelötet, vorher einen Sockel einsetzen) und **die DOS-ROMs entfernen** (1541: UB3 und UB4, 1541-II: U4) – der Multi-Speeder liefert jetzt das DOS; ein verbliebenes ROM führt zu einem Adresskonflikt.
 4. Die Multi-Speeder-Platine in den CPU-Sockel stecken, die 6502 in den Sockel U1 der Platine setzen.
-5. Das Parallelkabel von CN2 zum Userport des Rechners verbinden (CN2 Pin 1 CA2 → FLAG2, Pin 2–9 PA0–PA7 → PB0–PB7, Pin 10 CA1 ← PC2; Handbuch Kapitel 2.4).
+5. Das Parallelkabel von CN2 (1541-II: CN1 oder CN2) zum Userport des Rechners verbinden (CN2 Pin 1 CA2 → FLAG2, Pin 2–9 PA0–PA7 → PB0–PB7, Pin 10 CA1 ← PC2; Handbuch Kapitel 2.5).
 6. Im Rechner einen DolphinDos26-Kernal einsetzen: `C64DolphinDos26.bin` (C64), `C64IIDolphinDos26.bin` (C64 II und C64-Modus des C128); den C128-Kernal für den C128-Modus gibt es im Release von [DolphinDOS26](https://github.com/FraEgg/DolphinDOS).
 7. Beim ersten Start meldet sich das Laufwerk mit `73,CBM DOS V2.6 1541` (Bank 1). Mit `OPEN 1,8,15,"I:8@RNROM":CLOSE 1` umschalten, die Leuchtdiode blinkt achtmal. `@` meldet `73,DOLPHINDOS26 1541,00,00`, beim Laden erscheint `LOADING DD:`.
 8. Das RAM mit `MS-DIAG` von der MS-Tools-Diskette prüfen.
@@ -361,7 +425,7 @@ rom/             DolphinDos26-ROMs für die 1541 und den C64 (auch C64-Modus des
                  EPROM-Vorlage C1541_29F040.BIN (Laufwerk)
 ms-tools/        ms-tools.d64
 rom-builder/     MS-ROM-Builder: Browser-Tool für eigene EPROM-Abbilder
-hardware/        Gerber, Schaltpläne, Stückliste, GAL- und ATmega-Dateien (V3.3)
+hardware/        Gerber, Schaltpläne, Stückliste, GAL- und ATmega-Dateien (V3.3, Platinen für 1541 und 1541-II)
 assets/          Bilder für diese Seite
 tools/           Pflegeskripte für dieses Repository (make_eprom_1541.py, update_release.py)
 CHECKSUMS.*      MD5 und SHA-256 aller veröffentlichten Dateien
