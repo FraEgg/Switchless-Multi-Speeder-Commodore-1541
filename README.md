@@ -8,11 +8,11 @@
 
 | | English | Deutsch |
 |---|---|---|
-| MS-ROM-Builder (browser tool for your own EPROM images) | [HTML](rom-builder/MS-ROM-Builder.html) | [HTML](rom-builder/MS-ROM-Builder.html) |
+| MS-ROM-Builder (browser tool for your own EPROM images) | [HTML](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/rom-builder/MS-ROM-Builder.html) | [HTML](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/rom-builder/MS-ROM-Builder.html) |
 | 1541 Multi-Speeder V3 manual (hardware, parallel cable, C64 kernal, build instructions, BOM) | [PDF](manuals/en/MultiSpeeder1541_Manual.pdf) | [PDF](manuals/de/MultiSpeeder1541_Handbuch.pdf) |
 | DolphinDos26 manual (operation, commands, MS-Tools) | [DolphinDOS26](https://github.com/FraEgg/DolphinDOS) | [DolphinDOS26](https://github.com/FraEgg/DolphinDOS) |
-| Interactive bill of materials, board for the **1541** (open in a browser) | [HTML](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) | [HTML](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) |
-| Interactive bill of materials, board for the **1541-II** (open in a browser) | [HTML](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) | [HTML](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) |
+| Interactive bill of materials, board for the **1541** (open in a browser) | [HTML](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) | [HTML](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) |
+| Interactive bill of materials, board for the **1541-II** (open in a browser) | [HTML](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) | [HTML](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) |
 | Order the **1541** board at PCBWay / Platine für die **1541** bei PCBWay bestellen | [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) | [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) |
 | Order the **1541-II** board at PCBWay / Platine für die **1541-II** bei PCBWay bestellen | [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html) | [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html) |
 
@@ -65,8 +65,8 @@ The 1541 and the 1541-II have different main boards, so each drive gets its own 
 | Parallel connector | CN2 | CN1 and CN2 (same pinout, bottom side) |
 | SPI header for the ATmega | J4 | J5 |
 | Extra solder jumper | – | J4 RESET TYPE (closed): drive reset to the 6502 |
-| Gerber files | [`v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip) | [`v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip) |
-| Bill of materials | [CSV](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.csv), [interactive](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) | [CSV](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.csv), [interactive](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) |
+| Gerber files | [`v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip?raw=true) | [`v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip?raw=true) |
+| Bill of materials | [CSV](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.csv), [interactive](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) | [CSV](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.csv), [interactive](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) |
 | Schematic, board drawing | [schematic](hardware/schematics/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_schematics.pdf), [board](hardware/schematics/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_PCB.pdf) | [schematic](hardware/schematics/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_schematics.pdf), [board](hardware/schematics/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_PCB.pdf) |
 | Order at PCBWay | [Multi-Speeder V3 for the 1541](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) | [Multi-Speeder V3 for the 1541-II](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html) |
 
@@ -80,12 +80,12 @@ The 1541 and the 1541-II have different main boards, so each drive gets its own 
 
 | File | Goes into | Content |
 |---|---|---|
-| [`C1541_29F040.BIN`](rom/C1541_29F040.BIN) | EPROM U3 of the Multi-Speeder board (29F040, 512 KB) | template: original Commodore DOS 2.6 (325302-01 + 901229-05) in banks 1 and 3–6, original DolphinDOS 2.0 in bank 2, DolphinDos26DD2 in bank 7, DolphinDos26 in bank 8 |
-| [`1541DolphinDos26.bin`](rom/1541DolphinDos26.bin) | EPROM U3, bank 8 (offset `$70000`) | DolphinDos26 for the 1541 (64 KB, parallel cable on the PIA), for your own EPROM image |
-| [`C1541_DOLPHINDOS26DD2.bin`](rom/C1541_DOLPHINDOS26DD2.bin) | EPROM U3, bank 7 (offset `$60000`) | DolphinDos26DD2 (64 KB, parallel cable on VIA1 like DolphinDOS 2.0/SpeedDOS) |
-| [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin) | kernal socket of the C64 | C64 kernal DolphinDos26 (8 KB) |
-| [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin) | combined BASIC/kernal ROM of the C64 II, or ROM 251913 of the C128 (C64 mode) | C64 BASIC and kernal DolphinDos26 (16 KB) |
-| [`ms-tools.d64`](ms-tools/ms-tools.d64) | disk | MS-Tools for testing (`MS-DIAG`) and copying |
+| [`C1541_29F040.BIN`](rom/C1541_29F040.BIN?raw=true) | EPROM U3 of the Multi-Speeder board (29F040, 512 KB) | template: original Commodore DOS 2.6 (325302-01 + 901229-05) in banks 1 and 3–6, original DolphinDOS 2.0 in bank 2, DolphinDos26DD2 in bank 7, DolphinDos26 in bank 8 |
+| [`1541DolphinDos26.bin`](rom/1541DolphinDos26.bin?raw=true) | EPROM U3, bank 8 (offset `$70000`) | DolphinDos26 for the 1541 (64 KB, parallel cable on the PIA), for your own EPROM image |
+| [`C1541_DOLPHINDOS26DD2.bin`](rom/C1541_DOLPHINDOS26DD2.bin?raw=true) | EPROM U3, bank 7 (offset `$60000`) | DolphinDos26DD2 (64 KB, parallel cable on VIA1 like DolphinDOS 2.0/SpeedDOS) |
+| [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin?raw=true) | kernal socket of the C64 | C64 kernal DolphinDos26 (8 KB) |
+| [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin?raw=true) | combined BASIC/kernal ROM of the C64 II, or ROM 251913 of the C128 (C64 mode) | C64 BASIC and kernal DolphinDos26 (16 KB) |
+| [`ms-tools.d64`](ms-tools/ms-tools.d64?raw=true) | disk | MS-Tools for testing (`MS-DIAG`) and copying |
 | [`hardware/gal`](hardware/gal) | GAL ATF16V8B (U7) | address decoder `ATF16V8_PAL_Adressendecoder_V3PIA_1541.jed` |
 | [`hardware/atmega328p`](hardware/atmega328p) | ATmega328P (U6) | ROM switcher firmware (`.hex`), source (`.ino`), XGecu project (`.mpj`) |
 
@@ -175,7 +175,7 @@ ATmega328P fuse bytes: low `0xFF`, high `0xDE`, extended `0xFD`, lock bits `0xCF
 
 ## MS-ROM-Builder (build your own EPROM images)
 
-[`rom-builder/MS-ROM-Builder.html`](rom-builder/MS-ROM-Builder.html) is a browser tool for assembling the 512 KB EPROM image of the 1541 Multi-Speeder yourself. Download the file and open it in a current browser – no installation, works offline on Windows, macOS and Linux, and the ROM files never leave your computer. The tool contains no ROMs. It is one tool for all three Multi-Speeder boards (1541, external 1571, C128DCR); choose **1541** at the top right.
+[`rom-builder/MS-ROM-Builder.html`](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/rom-builder/MS-ROM-Builder.html) is a browser tool for assembling the 512 KB EPROM image of the 1541 Multi-Speeder yourself. The link opens it directly in the browser (GitHub Pages); to use it offline, download the file from the folder [`rom-builder`](rom-builder) and open it in a current browser – no installation, runs on Windows, macOS and Linux, and the ROM files never leave your computer. The tool contains no ROMs. It is one tool for all three Multi-Speeder boards (1541, external 1571, C128DCR); choose **1541** at the top right.
 
 - All eight banks with the slots of the 1541: whole bank (64 KB), ROM `$8000`–`$FFFF` (32 KB), DOS ROM `$C000`–`$FFFF` (16 KB) or two single 8 KB ROMs. The template `C1541_29F040.BIN` is preset; a second preset holds SpeedDos26 in bank 3.
 - Drop your ROM files in: they are assigned by their checksum, or placed directly onto a slot. Finished images can be opened, split into their parts and single banks replaced.
@@ -227,7 +227,7 @@ Verify your download with `sha256sum -c CHECKSUMS.sha256` or `md5sum -c CHECKSUM
 
 ## JiffyDOS licence: please check
 
-The C64 kernals [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin) and [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin) contain JiffyDOS transfer routines that are instruction-identical to a JiffyDOS kernal (JiffyDOS sd2iec kernal); the same applies to the C128 kernals in the DolphinDOS26 project. The drive template `C1541_29F040.BIN` is free of JiffyDOS code; the JiffyDOS drive firmware is not included. Jim Brain of RETRO Innovations, which holds the JiffyDOS licence rights, confirmed that publishing the DolphinDos26 kernals on GitHub is fine. As he describes it, code that implements the same transfer behaviour without being an exact copy needs no licence. If the transfer code is the same, as it is here, he believes the end user would need one.
+The C64 kernals [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin?raw=true) and [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin?raw=true) contain JiffyDOS transfer routines that are instruction-identical to a JiffyDOS kernal (JiffyDOS sd2iec kernal); the same applies to the C128 kernals in the DolphinDOS26 project. The drive template `C1541_29F040.BIN` is free of JiffyDOS code; the JiffyDOS drive firmware is not included. Jim Brain of RETRO Innovations, which holds the JiffyDOS licence rights, confirmed that publishing the DolphinDos26 kernals on GitHub is fine. As he describes it, code that implements the same transfer behaviour without being an exact copy needs no licence. If the transfer code is the same, as it is here, he believes the end user would need one.
 
 **Please check for yourself whether your use calls for an official JiffyDOS licence:** <https://www.jiffydos.com>
 
@@ -285,8 +285,8 @@ Auch ohne echte Hardware läuft der Multi-Speeder V3, nämlich als FPGA-Core: **
 | Parallelanschluss | CN2 | CN1 und CN2 (gleiche Belegung, Unterseite) |
 | SPI-Stecker für den ATmega | J4 | J5 |
 | Zusätzliche Lötbrücke | – | J4 RESET TYPE (geschlossen): Laufwerks-Reset zur 6502 |
-| Gerber-Dateien | [`v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip) | [`v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip) |
-| Stückliste | [CSV](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.csv), [interaktiv](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) | [CSV](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.csv), [interaktiv](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) |
+| Gerber-Dateien | [`v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.kicad_pcb.zip?raw=true) | [`v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip`](hardware/gerber/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.kicad_pcb.zip?raw=true) |
+| Stückliste | [CSV](hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB.csv), [interaktiv](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/hardware/bom/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_ibom.html) | [CSV](hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB.csv), [interaktiv](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/hardware/bom/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_ibom.html) |
 | Schaltplan, Platinenzeichnung | [Schaltplan](hardware/schematics/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_schematics.pdf), [Platine](hardware/schematics/v3.3_1541_CPU_THT_DD3_Multi-Speeder_512KB_PCB.pdf) | [Schaltplan](hardware/schematics/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_schematics.pdf), [Platine](hardware/schematics/v3.3_1541II_CPU_SMD_DD3_Multi-Speeder_512KB_PCB.pdf) |
 | Bei PCBWay bestellen | [Multi-Speeder V3 für die 1541](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) | [Multi-Speeder V3 für die 1541-II](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html) |
 
@@ -300,12 +300,12 @@ Auch ohne echte Hardware läuft der Multi-Speeder V3, nämlich als FPGA-Core: **
 
 | Datei | Kommt in | Inhalt |
 |---|---|---|
-| [`C1541_29F040.BIN`](rom/C1541_29F040.BIN) | EPROM U3 der Multi-Speeder-Platine (29F040, 512 KB) | Vorlage: originales Commodore-DOS 2.6 (325302-01 + 901229-05) in den Bänken 1 und 3–6, originales DolphinDOS 2.0 in Bank 2, DolphinDos26DD2 in Bank 7, DolphinDos26 in Bank 8 |
-| [`1541DolphinDos26.bin`](rom/1541DolphinDos26.bin) | EPROM U3, Bank 8 (Offset `$70000`) | DolphinDos26 für die 1541 (64 KB, Parallelkabel am PIA), für ein eigenes EPROM-Abbild |
-| [`C1541_DOLPHINDOS26DD2.bin`](rom/C1541_DOLPHINDOS26DD2.bin) | EPROM U3, Bank 7 (Offset `$60000`) | DolphinDos26DD2 (64 KB, Parallelkabel am VIA1 wie bei DolphinDOS 2.0/SpeedDOS) |
-| [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin) | Kernal-Sockel des C64 | C64-Kernal DolphinDos26 (8 KB) |
-| [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin) | kombiniertes BASIC-/Kernal-ROM des C64 II oder ROM 251913 des C128 (C64-Modus) | C64-BASIC und -Kernal DolphinDos26 (16 KB) |
-| [`ms-tools.d64`](ms-tools/ms-tools.d64) | Diskette | MS-Tools zum Testen (`MS-DIAG`) und Kopieren |
+| [`C1541_29F040.BIN`](rom/C1541_29F040.BIN?raw=true) | EPROM U3 der Multi-Speeder-Platine (29F040, 512 KB) | Vorlage: originales Commodore-DOS 2.6 (325302-01 + 901229-05) in den Bänken 1 und 3–6, originales DolphinDOS 2.0 in Bank 2, DolphinDos26DD2 in Bank 7, DolphinDos26 in Bank 8 |
+| [`1541DolphinDos26.bin`](rom/1541DolphinDos26.bin?raw=true) | EPROM U3, Bank 8 (Offset `$70000`) | DolphinDos26 für die 1541 (64 KB, Parallelkabel am PIA), für ein eigenes EPROM-Abbild |
+| [`C1541_DOLPHINDOS26DD2.bin`](rom/C1541_DOLPHINDOS26DD2.bin?raw=true) | EPROM U3, Bank 7 (Offset `$60000`) | DolphinDos26DD2 (64 KB, Parallelkabel am VIA1 wie bei DolphinDOS 2.0/SpeedDOS) |
+| [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin?raw=true) | Kernal-Sockel des C64 | C64-Kernal DolphinDos26 (8 KB) |
+| [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin?raw=true) | kombiniertes BASIC-/Kernal-ROM des C64 II oder ROM 251913 des C128 (C64-Modus) | C64-BASIC und -Kernal DolphinDos26 (16 KB) |
+| [`ms-tools.d64`](ms-tools/ms-tools.d64?raw=true) | Diskette | MS-Tools zum Testen (`MS-DIAG`) und Kopieren |
 | [`hardware/gal`](hardware/gal) | GAL ATF16V8B (U7) | Adressdecoder `ATF16V8_PAL_Adressendecoder_V3PIA_1541.jed` |
 | [`hardware/atmega328p`](hardware/atmega328p) | ATmega328P (U6) | Firmware des ROM-Umschalters (`.hex`), Quelltext (`.ino`), XGecu-Projekt (`.mpj`) |
 
@@ -390,7 +390,7 @@ Fuse-Bytes des ATmega328P: Low `0xFF`, High `0xDE`, Extended `0xFD`, Lock-Bits `
 
 ## MS-ROM-Builder (EPROM-Abbilder selbst bauen)
 
-[`rom-builder/MS-ROM-Builder.html`](rom-builder/MS-ROM-Builder.html) ist ein Browser-Tool, mit dem sich das 512-KB-EPROM-Abbild des 1541 Multi-Speeders selbst zusammenstellen lässt. Die Datei herunterladen und in einem aktuellen Browser öffnen – ohne Installation, offline unter Windows, macOS und Linux, und die ROM-Dateien verlassen den Rechner nicht. Das Tool enthält keine ROMs. Es ist ein Tool für alle drei Multi-Speeder-Platinen (1541, externe 1571, C128DCR); oben rechts **1541** wählen.
+[`rom-builder/MS-ROM-Builder.html`](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/rom-builder/MS-ROM-Builder.html) ist ein Browser-Tool, mit dem sich das 512-KB-EPROM-Abbild des 1541 Multi-Speeders selbst zusammenstellen lässt. Der Link öffnet es direkt im Browser (GitHub Pages); für die Offline-Nutzung die Datei aus dem Ordner [`rom-builder`](rom-builder) herunterladen und in einem aktuellen Browser öffnen – ohne Installation, unter Windows, macOS und Linux, und die ROM-Dateien verlassen den Rechner nicht. Das Tool enthält keine ROMs. Es ist ein Tool für alle drei Multi-Speeder-Platinen (1541, externe 1571, C128DCR); oben rechts **1541** wählen.
 
 - Alle acht Bänke mit den Steckplätzen der 1541: ganze Bank (64 KB), ROM `$8000`–`$FFFF` (32 KB), DOS-ROM `$C000`–`$FFFF` (16 KB) oder zwei einzelne 8-KB-ROMs. Die Vorlage `C1541_29F040.BIN` ist voreingestellt; eine zweite Voreinstellung enthält SpeedDos26 in Bank 3.
 - ROM-Dateien hineinziehen: Sie werden über ihre Prüfsumme zugeordnet oder direkt auf einen Steckplatz gelegt. Fertige Abbilder lassen sich öffnen, in ihre Teile zerlegen und einzelne Bänke tauschen.
@@ -437,7 +437,7 @@ Den Download prüfen mit `sha256sum -c CHECKSUMS.sha256` oder `md5sum -c CHECKSU
 
 ## JiffyDOS-Lizenz: bitte prüfen
 
-Die C64-Kernals [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin) und [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin) enthalten JiffyDOS-Übertragungsroutinen, die befehlsgleich aus einem JiffyDOS-Kernal stammen (JiffyDOS-sd2iec-Kernal); dasselbe gilt für die C128-Kernals im Projekt DolphinDOS26. Die Laufwerks-Vorlage `C1541_29F040.BIN` enthält keinen JiffyDOS-Code; die JiffyDOS-Firmware für das Laufwerk ist nicht enthalten. Jim Brain von RETRO Innovations, das die JiffyDOS-Lizenzrechte hält, hat die Veröffentlichung der DolphinDos26-Kernals auf GitHub erlaubt. Nach seiner Beschreibung ist für Code, der dasselbe Übertragungsverhalten umsetzt, aber keine genaue Kopie ist, keine Lizenz nötig. Ist der Übertragungscode gleich, wie hier, wäre nach seiner Einschätzung beim Endnutzer eine Lizenz erforderlich.
+Die C64-Kernals [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin?raw=true) und [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin?raw=true) enthalten JiffyDOS-Übertragungsroutinen, die befehlsgleich aus einem JiffyDOS-Kernal stammen (JiffyDOS-sd2iec-Kernal); dasselbe gilt für die C128-Kernals im Projekt DolphinDOS26. Die Laufwerks-Vorlage `C1541_29F040.BIN` enthält keinen JiffyDOS-Code; die JiffyDOS-Firmware für das Laufwerk ist nicht enthalten. Jim Brain von RETRO Innovations, das die JiffyDOS-Lizenzrechte hält, hat die Veröffentlichung der DolphinDos26-Kernals auf GitHub erlaubt. Nach seiner Beschreibung ist für Code, der dasselbe Übertragungsverhalten umsetzt, aber keine genaue Kopie ist, keine Lizenz nötig. Ist der Übertragungscode gleich, wie hier, wäre nach seiner Einschätzung beim Endnutzer eine Lizenz erforderlich.
 
 **Bitte prüfe selbst, ob du wegen der Nutzung eine offizielle JiffyDOS-Lizenz erwerben solltest:** <https://www.jiffydos.com>
 
